@@ -20,12 +20,12 @@ data should never be the price of admission.
 Our story starts with a question: what happened to the future we were promised?
 **[Read our mission statement — It's Not 1997 →](https://digitaldisconnections.com/our-story.html)**
 
-## Three projects to get to know
+## Four projects to get to know
 
-| Build | Remember | Care |
-| :--- | :--- | :--- |
-| **[Batbox](https://github.com/Digital-Disconnections-LTD/batbox)** | **[Say You'll Remember Me](https://github.com/Digital-Disconnections-LTD/say-youll-remember-me)** | **[Cara](https://github.com/Digital-Disconnections-LTD/cara)** |
-| Your terminal. Your models. A whole Roost of possibilities. | Source-linked memory that can show its work. | Your body. Your data. Under your control. |
+| Build | Connect | Remember | Care |
+| :--- | :--- | :--- | :--- |
+| **[Batbox](https://github.com/Digital-Disconnections-LTD/batbox)** | **[Ghost in the Box](https://github.com/Digital-Disconnections-LTD/ghost-in-the-box)** | **[Say You'll Remember Me](https://github.com/Digital-Disconnections-LTD/say-youll-remember-me)** | **[Cara](https://github.com/Digital-Disconnections-LTD/cara)** |
+| Your terminal. Your models. A whole Roost of possibilities. | Your accounts. Your voice. Grow a conversation. | Source-linked memory that can show its work. | Your body. Your data. Under your control. |
 
 ### 🦇 Batbox — code after dark
 
@@ -45,6 +45,25 @@ services you choose to use control their own data practices.
 **[Meet Batbox](https://github.com/Digital-Disconnections-LTD/batbox)** ·
 [Take your first Flight](https://github.com/Digital-Disconnections-LTD/batbox/blob/main/docs/getting-started.md) ·
 [Contribute](https://github.com/Digital-Disconnections-LTD/batbox/blob/main/CONTRIBUTING.md)
+
+### 👻 Ghost in the Box — grow a conversation
+
+<a href="https://github.com/Digital-Disconnections-LTD/ghost-in-the-box">
+  <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/ghost-in-the-box/main/docs/assets/ghost-in-the-box-garden.png" alt="Ghost in the Box — a friendly glowing ghost grows conversations in a midnight garden" width="100%">
+</a>
+
+A local Python social engine for source-linked briefs, useful conversations,
+and publishing with receipts. Instagram and Threads tools, an optional Substack
+MCP connection, and a shared inbox and outbox keep the work connected. Bring your
+own accounts and connect Batbox or another MCP client.
+
+Ghost in the Box has no project-operated telemetry collector or analytics uploader.
+Sessions and drafts stay in local state; requests go to the providers and optional
+services you configure. This is a community project, and there is room to grow.
+
+**[Meet Ghost in the Box](https://github.com/Digital-Disconnections-LTD/ghost-in-the-box)** ·
+[Plant your first seed](https://github.com/Digital-Disconnections-LTD/ghost-in-the-box/blob/main/docs/getting-started.md) ·
+[Grow with us](https://github.com/Digital-Disconnections-LTD/ghost-in-the-box/blob/main/CONTRIBUTING.md)
 
 ### 🦛 Say You'll Remember Me — memory with receipts
 
@@ -75,6 +94,12 @@ help with multi-Bat conversations, a manager for multiple Flights in one window,
 and the small UI gremlins that headless testing cannot catch.
 
 [Join the Batbox Roost →](https://github.com/Digital-Disconnections-LTD/batbox/blob/main/CONTRIBUTING.md)
+
+Help Ghost in the Box grow with more provider adapters, better setup, clearer
+conversation context, or a friendly interface over its local stores. AI-assisted
+contributions are welcome with regression tests.
+
+[Join the ghost's garden →](https://github.com/Digital-Disconnections-LTD/ghost-in-the-box/blob/main/CONTRIBUTING.md)
 
 ---
 
