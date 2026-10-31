@@ -1,10 +1,8 @@
 <div align="center">
   <a href="https://digitaldisconnections.com/">
-    <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/digital-disconnections-logo.png" alt="Digital Disconnections — red and blue loop logo" width="88">
+    <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/digital-disconnections-header.svg" alt="Digital Disconnections — Build a future you can own. Private apps. Independent systems. Community projects." width="100%">
   </a>
-  <h1>Digital Disconnections</h1>
   <p><strong>Software should give us our lives back.</strong></p>
-  <p>Private apps. Independent systems. Tools you can own and communities you can help build.</p>
   <p><a href="https://digitaldisconnections.com/">Our website</a> · <a href="https://digitaldisconnections.com/our-story.html">Our mission: It's Not 1997</a> · <a href="https://github.com/orgs/Digital-Disconnections-LTD/repositories">Explore the projects</a></p>
 </div>
 
@@ -23,6 +21,11 @@ Our story starts with a question: what happened to the future we were promised?
 **[Read our mission statement — It's Not 1997 →](https://digitaldisconnections.com/our-story.html)**
 
 ## Three projects to get to know
+
+| Build | Remember | Care |
+| :--- | :--- | :--- |
+| **[Batbox](https://github.com/Digital-Disconnections-LTD/batbox)** | **[Say You'll Remember Me](https://github.com/Digital-Disconnections-LTD/say-youll-remember-me)** | **[Cara](https://github.com/Digital-Disconnections-LTD/cara)** |
+| Your terminal. Your models. A whole Roost of possibilities. | Source-linked memory that can show its work. | Your body. Your data. Under your control. |
 
 ### 🦇 Batbox — code after dark
 
