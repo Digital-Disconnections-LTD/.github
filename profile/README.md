@@ -20,7 +20,23 @@ data should never be the price of admission.
 Our story starts with a question: what happened to the future we were promised?
 **[Read our mission statement — It's Not 1997 →](https://digitaldisconnections.com/our-story.html)**
 
-## Four projects to get to know
+## Featured developer project
+
+<a href="https://github.com/Digital-Disconnections-LTD/whistle-coreml">
+  <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/whistle-coreml.svg" alt="Whistle Core ML — private, on-device speech recognition" width="100%">
+</a>
+
+Add private speech recognition to your **iPhone, iPad, or Mac** app with native
+Swift examples. Whistle transcribes seven languages on the device, with no cloud
+speech service. The 2-bit and 4-bit weights fit in a **16.51 MB ZIP**
+that expands to 20.55 MB.
+
+**[Explore Whistle Core ML →](https://github.com/Digital-Disconnections-LTD/whistle-coreml)** · [Models on Hugging Face](https://huggingface.co/Xananthium/whistle-coreml)
+
+We independently converted [Cactus Compute](https://github.com/cactus-compute/cactus)’s
+[Whistle model](https://huggingface.co/Cactus-Compute/whistle) to Core ML.
+
+## Four more projects to get to know
 
 | Build | Connect | Remember | Care |
 | :--- | :--- | :--- | :--- |
