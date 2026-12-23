@@ -20,6 +20,18 @@ data should never be the price of admission.
 Our story starts with a question: what happened to the future we were promised?
 **[Read our mission statement — It's Not 1997 →](https://digitaldisconnections.com/our-story.html)**
 
+## Featured Mac app
+
+<a href="https://github.com/Digital-Disconnections-LTD/beebo">
+  <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/beebo.svg" alt="Beebo for Mac. Offline dictation in an 18.7 MB download, speech model included." width="100%">
+</a>
+
+**18.7 MB for the whole download, including [Whistle Core ML](https://github.com/Digital-Disconnections-LTD/whistle-coreml).**
+Press a shortcut to dictate, or turn a recording into timestamped meeting notes.
+Beebo works offline from the first launch. Free and open source for macOS 15 and later.
+
+**[Download Beebo for Mac →](https://github.com/Digital-Disconnections-LTD/beebo/releases/latest/download/Beebo-1.0-macOS-universal.zip)** · [Source and screenshots](https://github.com/Digital-Disconnections-LTD/beebo) · [Privacy](https://github.com/Digital-Disconnections-LTD/beebo/blob/main/PRIVACY.md)
+
 ## Featured developer project
 
 <a href="https://github.com/Digital-Disconnections-LTD/whistle-coreml">
