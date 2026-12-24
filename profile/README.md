@@ -20,6 +20,16 @@ data should never be the price of admission.
 Our story starts with a question: what happened to the future we were promised?
 **[Read our mission statement — It's Not 1997 →](https://digitaldisconnections.com/our-story.html)**
 
+## SafeType for iPhone
+
+<a href="https://github.com/Digital-Disconnections-LTD/SafeType">
+  <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/SafeType/main/docs/images/safetype.svg" alt="SafeType by Digital Disconnections. An English and Spanish iOS keyboard with on-device dictation." width="100%">
+</a>
+
+**What does your keyboard remember?** Follow a word from the space bar to the local dictionary. See how dictation works on your phone. Build SafeType Local in Xcode, check the code yourself and tell us what we missed.
+
+**[Get SafeType on the App Store ↗](https://apps.apple.com/us/app/safetype-keyboard/id6760980455)** · [Explore the source](https://github.com/Digital-Disconnections-LTD/SafeType) · [Check the privacy claims](https://github.com/Digital-Disconnections-LTD/SafeType/blob/main/PRIVACY.md) · [Contribute](https://github.com/Digital-Disconnections-LTD/SafeType/blob/main/CONTRIBUTING.md)
+
 ## Open Trails & Campgrounds
 
 <a href="https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds">
