@@ -42,23 +42,23 @@ it for a weekend offline, use it in a classroom or build an app of your own.
 
 Our first edition includes **203,986 source trail records** and **783,407 directory
 listings**. No account or subscription is required to download the data.
-Submit a trail or campsite in ActiveX, or use the GitHub forms below.
+Record a private walk, ride or hike in [ActiveX Rayhunter Trail Maps on Google Play](https://play.google.com/store/apps/details?id=com.digitaldisconnections.trailbook). Share a trail section for review if you choose, or use the GitHub forms below.
 
 **[Get the dataset · ZIP, 1.83 GB →](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/releases/latest/download/ActiveX-Rayhunter-Dataset.zip)** · [Add a trail or campsite](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/issues/new/choose) · [How to contribute](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/blob/main/CONTRIBUTING.md)
 
 ## Beebo for Mac, iPhone and Android
 
 <a href="https://github.com/Digital-Disconnections-LTD/beebo">
-  <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/beebo.svg" alt="Beebo for Mac. Offline dictation in an 18.7 MB download, speech model included." width="100%">
+  <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/beebo-hackpgh.webp" alt="Beebo at the soldering bench with an oscilloscope and a HackPGH sign in Pittsburgh." width="100%">
 </a>
 
-**Free, open-source transcription that works in airplane mode.** Record a voice note on your phone and tap a timestamp to hear the exact words again. On a Mac, dictate with a shortcut or turn a meeting recording into searchable notes. The Mac download is 18.7 MB with the speech model included.
+**Free, open-source voice notes and dictation.** Tap a timestamp on your phone to hear what was said, or dictate on your Mac with a keyboard shortcut. The speech model comes with the app. You can turn Wi-Fi off before you even open it.
 
-[Download Beebo 1.0 for Mac](https://github.com/Digital-Disconnections-LTD/beebo/releases/download/v1.0-build.2/Beebo-1.0-macOS-universal.zip) · [Mac source](https://github.com/Digital-Disconnections-LTD/beebo) · [iPhone and Android source](https://github.com/Digital-Disconnections-LTD/beebo-mobile)
+**[Get Beebo on Google Play](https://play.google.com/store/apps/details?id=com.digitaldisconnections.fieldscribe)** · **[Download Beebo 1.0 for Mac](https://github.com/Digital-Disconnections-LTD/beebo/releases/download/v1.0-build.2/Beebo-1.0-macOS-universal.zip)** · [Mac source](https://github.com/Digital-Disconnections-LTD/beebo) · [iPhone and Android source](https://github.com/Digital-Disconnections-LTD/beebo-mobile)
 
-**We built Beebo to support [HackPGH](https://www.hackpgh.org/).** This Pittsburgh makerspace gives neighbors a place to learn to weld, use a laser cutter or try 3D printing without buying their own equipment. If Beebo helps you, please consider a small donation.
+**Beebo is a master with a soldering iron.** This project is a thank-you to the volunteers at [HackPGH](https://hackpgh.org/), the Pittsburgh makerspace where someone will pull up a stool and show you how to make your first solder joint.
 
-**[Donate directly to HackPGH →](https://members.hackpgh.org/donate)**
+**[Donate directly to HackPGH →](https://members.hackpgh.org/donate)** · [Visit the workshop](https://hackpgh.org/#when-is-hackpgh)
 
 ## Featured developer project
 
