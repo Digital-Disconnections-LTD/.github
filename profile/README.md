@@ -46,17 +46,19 @@ Submit a trail or campsite in ActiveX, or use the GitHub forms below.
 
 **[Get the dataset · ZIP, 1.83 GB →](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/releases/latest/download/ActiveX-Rayhunter-Dataset.zip)** · [Add a trail or campsite](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/issues/new/choose) · [How to contribute](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/blob/main/CONTRIBUTING.md)
 
-## Featured Mac app
+## Beebo for Mac, iPhone and Android
 
 <a href="https://github.com/Digital-Disconnections-LTD/beebo">
   <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/beebo.svg" alt="Beebo for Mac. Offline dictation in an 18.7 MB download, speech model included." width="100%">
 </a>
 
-**18.7 MB for the whole download, including [Whistle Core ML](https://github.com/Digital-Disconnections-LTD/whistle-coreml).**
-Press a shortcut to dictate, or turn a recording into timestamped meeting notes.
-Beebo works offline from the first launch. Free and open source for macOS 15 and later.
+**Free, open-source transcription that works in airplane mode.** Record a voice note on your phone and tap a timestamp to hear the exact words again. On a Mac, dictate with a shortcut or turn a meeting recording into searchable notes. The Mac download is 18.7 MB with the speech model included.
 
-**[Download Beebo for Mac →](https://github.com/Digital-Disconnections-LTD/beebo/releases/latest/download/Beebo-1.0-macOS-universal.zip)** · [Source and screenshots](https://github.com/Digital-Disconnections-LTD/beebo) · [Privacy](https://github.com/Digital-Disconnections-LTD/beebo/blob/main/PRIVACY.md)
+[Download Beebo 1.0 for Mac](https://github.com/Digital-Disconnections-LTD/beebo/releases/download/v1.0-build.2/Beebo-1.0-macOS-universal.zip) · [Mac source](https://github.com/Digital-Disconnections-LTD/beebo) · [iPhone and Android source](https://github.com/Digital-Disconnections-LTD/beebo-mobile)
+
+**We built Beebo to support [HackPGH](https://www.hackpgh.org/).** This Pittsburgh makerspace gives neighbors a place to learn to weld, use a laser cutter or try 3D printing without buying their own equipment. If Beebo helps you, please consider a small donation.
+
+**[Donate directly to HackPGH →](https://members.hackpgh.org/donate)**
 
 ## Featured developer project
 
