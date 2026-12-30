@@ -30,10 +30,10 @@ Our story starts with a question: what happened to the future we were promised?
 
 **[Get SafeType on the App Store ↗](https://apps.apple.com/us/app/safetype-keyboard/id6760980455)** · [Explore the source](https://github.com/Digital-Disconnections-LTD/SafeType) · [Check the privacy claims](https://github.com/Digital-Disconnections-LTD/SafeType/blob/main/PRIVACY.md) · [Contribute](https://github.com/Digital-Disconnections-LTD/SafeType/blob/main/CONTRIBUTING.md)
 
-## Open Trails & Campgrounds
+## ActiveX Rayhunter Dataset
 
 <a href="https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds">
-  <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/main/art/field-guide.svg" alt="Open Trails and Campgrounds. Download the map. Add a place you know." width="100%">
+  <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/main/art/field-guide.svg" alt="ActiveX Rayhunter Dataset. Download the map. Add a place you know." width="100%">
 </a>
 
 **Public land deserves public maps.** We’re democratizing access to maps by sharing
@@ -42,8 +42,9 @@ it for a weekend offline, use it in a classroom or build an app of your own.
 
 Our first edition includes **203,986 source trail records** and **783,407 directory
 listings**. No account or subscription is required to download the data.
+Submit a trail or campsite in ActiveX, or use the GitHub forms below.
 
-**[Get the map →](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds#download-and-explore)** · [Add a trail or campsite](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/issues/new/choose) · [How to contribute](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/blob/main/CONTRIBUTING.md)
+**[Get the dataset · ZIP, 1.83 GB →](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/releases/latest/download/ActiveX-Rayhunter-Dataset.zip)** · [Add a trail or campsite](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/issues/new/choose) · [How to contribute](https://github.com/Digital-Disconnections-LTD/open-trails-and-campgrounds/blob/main/CONTRIBUTING.md)
 
 ## Featured Mac app
 
