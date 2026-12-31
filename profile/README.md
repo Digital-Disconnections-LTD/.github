@@ -3,10 +3,10 @@
     <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/digital-disconnections-header.svg" alt="Digital Disconnections — Build a future you can own. Private apps. Independent systems. Community projects." width="100%">
   </a>
   <p><strong>
-    <a href="#activex-rayhunter-dataset">ActiveX&nbsp;Rayhunter</a> ·
-    <a href="#beebo-for-mac-iphone-and-android">Beebo</a> ·
-    <a href="#safetype-for-iphone">SafeType</a> ·
-    <a href="#glowup-glamour">Glowup&nbsp;Glamour</a>
+    <a href="#user-content-activex-rayhunter-dataset">ActiveX&nbsp;Rayhunter</a> ·
+    <a href="#user-content-beebo-for-mac-iphone-and-android">Beebo</a> ·
+    <a href="#user-content-safetype-for-iphone">SafeType</a> ·
+    <a href="#user-content-glowup-glamour">Glowup&nbsp;Glamour</a>
   </strong></p>
   <p><strong>Software should give us our lives back.</strong></p>
   <p><a href="https://digitaldisconnections.com/">Our website</a> · <a href="https://digitaldisconnections.com/our-story.html">Our mission: It's Not 1997</a> · <a href="https://github.com/orgs/Digital-Disconnections-LTD/repositories">Explore the projects</a></p>
