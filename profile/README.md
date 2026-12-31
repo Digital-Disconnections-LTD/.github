@@ -48,7 +48,7 @@ Record a private walk, ride or hike in [ActiveX Rayhunter Trail Maps on Google P
 
 ## Beebo for Mac, iPhone and Android
 
-<a href="https://github.com/Digital-Disconnections-LTD/beebo">
+<a href="https://digitaldisconnections.com/beebo">
   <img src="https://raw.githubusercontent.com/Digital-Disconnections-LTD/.github/main/profile/assets/beebo-hackpgh.webp" alt="Beebo at the soldering bench with an oscilloscope and a HackPGH sign in Pittsburgh." width="100%">
 </a>
 
